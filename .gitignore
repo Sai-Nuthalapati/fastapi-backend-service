@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment
+.env
+project_venv/
+
+# IDE
+.idea/
+
+# Testing cache
+.pytest_cache/
